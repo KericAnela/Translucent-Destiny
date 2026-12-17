@@ -1,4 +1,4 @@
-SCREEN 0h
+SCREEN 0
 WIDTH 80, 25
 
 DIM choice$
@@ -17,7 +17,7 @@ DO
     COLOR 11
     PRINT "   ~ ~ ~   REALM OF TRANSLUCENT SKIES (v2006.04)   ~ ~ ~"
     COLOR 8
-    PRINT "   \"Your journey to find the Ultimate Artifact awaits... right after a pull!\""
+    PRINT "Your journey to find the Ultimate Artifact awaits... right after a pull!"
     PRINT STRING$(80, "-")
     PRINT
 
