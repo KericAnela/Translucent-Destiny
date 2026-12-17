@@ -1,9 +1,4 @@
-' ============================================================================
-' BLACKCOMB: CHRONICLES OF TRANSLUCENT DESTINY
-' Main Menu Prototype (80x25 Text Mode)
-' ============================================================================
-
-SCREEN 0
+SCREEN 0h
 WIDTH 80, 25
 
 DIM choice$
@@ -11,7 +6,7 @@ DIM choice$
 DO
     CLS
 
-    ' --- TOP STATUS BAR (FRUTIGER AERO CYAN/WHITE THEME) ---
+    ' --- TOP STATUS BAR ---
     COLOR 15, 3
     PRINT STRING$(80, " ")
     LOCATE 1, 3: PRINT "BLACKCOMB: AERO QUEST"
@@ -26,14 +21,12 @@ DO
     PRINT STRING$(80, "-")
     PRINT
 
-    ' --- SMALL, SAD [1] GAMEPLAY BUTTON ---
     COLOR 7
     PRINT "   +-----------------------+"
     PRINT "   |  [1] Gameplay         |"
     PRINT "   +-----------------------+"
     PRINT
 
-    ' --- GIANT, FLASHY, PREDATORY [2] GACHA BUTTON ---
     COLOR 14
     PRINT "   +========================================================================+"
     COLOR 13
@@ -46,12 +39,10 @@ DO
     PRINT "   +========================================================================+"
     PRINT
 
-    ' --- TINY QUIT OPTION ---
     COLOR 8
     PRINT "   [3] Quit (Forfeit imaginary daily login streak)"
     PRINT
 
-    ' --- INPUT PROMPT ---
     COLOR 15
     INPUT "   Enter selection (1, 2, or 3): ", choice$
 

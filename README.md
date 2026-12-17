@@ -1,2 +1,2 @@
 # Vulnerable-Enumeration
-A gacha game made in QBasic, featuring characters, weapons, and other goodies.
+A prototype of a gacha game with a deep and convoluted story and a lovable cast of characters.
